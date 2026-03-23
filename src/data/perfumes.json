@@ -1,0 +1,1199 @@
+[
+  {
+    "id": 1,
+    "name": "By the Fireplace",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "pink pepper, orange, clove",
+      "mid": "chestnut, guaiac wood",
+      "base": "vanilla, cashmeran, peru balsam"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "nostalgic, comforting, warm",
+    "aesthetic": "cabin, fireplace, winter evening",
+    "colors": "amber, orange, deep brown",
+    "description": "crackling logs and marshmallow smoke on a wool sweater",
+    "vibeText": "The room smells like someone you love just built a fire",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Jazz Club",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "pink pepper, lemon, neroli",
+      "mid": "rum, java vetiver, clary sage",
+      "base": "tobacco leaf, vanilla, styrax"
+    },
+    "priceRange": "$$$",
+    "genderLean": "masculine",
+    "emotion": "confident, relaxed, smoky",
+    "aesthetic": "speakeasy, leather booth, dim lights",
+    "colors": "burgundy, mahogany, gold",
+    "description": "leather seats and old cocktails in a room full of stories",
+    "vibeText": "Saturday night in a place that doesn't need a sign",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "night-out",
+      "date-night"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Coffee Break",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "coffee, lavender",
+      "mid": "milk mousse",
+      "base": "cedar, tonka bean, musk"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "comforting, cozy, familiar",
+    "aesthetic": "morning kitchen, cafe, lazy weekend",
+    "colors": "cream, espresso, soft brown",
+    "description": "your favorite mug and nowhere to be",
+    "vibeText": "The scent of permission to slow down",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Grand Soir",
+    "brand": "Maison Francis Kurkdjian",
+    "notes": {
+      "top": "amber, labdanum",
+      "mid": "tonka bean, benzoin",
+      "base": "vanilla, amber"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "opulent, warm, enveloping",
+    "aesthetic": "grand hotel lobby, velvet, candlelight",
+    "colors": "gold, deep amber, burgundy",
+    "description": "pure liquid amber that wraps around you like cashmere",
+    "vibeText": "You've checked into the most beautiful hotel you've ever seen",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "date-night",
+      "travel-memory"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Tobacco Vanille",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "tobacco leaf, spices",
+      "mid": "tonka bean, tobacco blossom, vanilla, cacao",
+      "base": "dried fruits, wood sap"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "bold, indulgent, nostalgic",
+    "aesthetic": "gentleman's study, old books, whiskey",
+    "colors": "tobacco brown, cream, gold",
+    "description": "a leather armchair and a secret you'll never tell",
+    "vibeText": "Main character in someone else's memory",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "date-night",
+      "quiet-power"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Whispers in the Library",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "pepper elemi, essence of aldehydes",
+      "mid": "cedar, essence of tolu balm",
+      "base": "benzoin, vanilla, musk"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "contemplative, warm, intellectual",
+    "aesthetic": "old library, wooden shelves, afternoon light",
+    "colors": "amber, parchment, warm gray",
+    "description": "dust motes in golden light between ancient shelves",
+    "vibeText": "That feeling when you open a book and forget the world",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Autumn Vibes",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "styrax, psychedelic water, patchouli heart",
+      "mid": "cedar, mate, musk",
+      "base": "woody ambers, cashmere, skin musk"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "melancholic, grounded, peaceful",
+    "aesthetic": "forest walk, fallen leaves, misty morning",
+    "colors": "rust, forest green, brown",
+    "description": "wet earth and the last warm day before everything changes",
+    "vibeText": "October wrapped in a scarf",
+    "seasons": [
+      "fall"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "travel-memory",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Lost Cherry",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "black cherry, cherry liqueur, almond",
+      "mid": "turkish rose, jasmine sambac",
+      "base": "peru balsam, roasted tonka, sandalwood"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "seductive, playful, indulgent",
+    "aesthetic": "cherry orchard, midnight, velvet",
+    "colors": "deep red, black, rose gold",
+    "description": "the most sophisticated thing that ever happened to a cherry",
+    "vibeText": "A love letter written in dark fruit and smoke",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm",
+      "bright"
+    ],
+    "occasions": [
+      "night-out",
+      "date-night"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Beach Walk",
+    "brand": "Maison Margiela Replica",
+    "notes": {
+      "top": "bergamot, lemon, pink pepper",
+      "mid": "coconut milk, ylang ylang, heliotrope",
+      "base": "musk, cedar, benzoin"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "nostalgic, relaxing, euphoric",
+    "aesthetic": "tropical vacation, midnight arrival, sun-bleached",
+    "colors": "sand, sky blue, white",
+    "description": "pure essence of vacation with silken humidity",
+    "vibeText": "Salt on your skin and nowhere to be until tomorrow",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "warm"
+    ],
+    "occasions": [
+      "travel-memory",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Kai",
+    "brand": "Kai",
+    "notes": {
+      "top": "gardenia, white exotic flowers",
+      "mid": "tuberose, jasmine",
+      "base": "white musk"
+    },
+    "priceRange": "$$",
+    "genderLean": "feminine",
+    "emotion": "fresh, dewy, light",
+    "aesthetic": "clean, simple, tropical garden",
+    "colors": "white, pale green, soft pink",
+    "description": "gardenias after a warm rain",
+    "vibeText": "The simplest, most beautiful version of clean",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Santal 33",
+    "brand": "Le Labo",
+    "notes": {
+      "top": "violet, cardamom",
+      "mid": "iris, ambrox, papyrus",
+      "base": "cedarwood, leather, sandalwood, musk"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "cool, mysterious, magnetic",
+    "aesthetic": "brooklyn loft, gallery opening, worn leather",
+    "colors": "cream, sandalwood, smoke gray",
+    "description": "the scent that made strangers ask 'what are you wearing'",
+    "vibeText": "You walk into a room and the room notices",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "dark",
+      "fresh"
+    ],
+    "occasions": [
+      "quiet-power",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Light Blue",
+    "brand": "Dolce & Gabbana",
+    "notes": {
+      "top": "sicilian lemon, apple, cedar, bellflower",
+      "mid": "bamboo, white rose, jasmine",
+      "base": "cedar, musk, amber"
+    },
+    "priceRange": "$$",
+    "genderLean": "feminine",
+    "emotion": "joyful, bright, carefree",
+    "aesthetic": "mediterranean coast, lemon groves, white linen",
+    "colors": "cerulean, lemon, white",
+    "description": "italian summer in a bottle",
+    "vibeText": "Lemon trees and someone calling you from the balcony",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "travel-memory",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Acqua di Gio",
+    "brand": "Giorgio Armani",
+    "notes": {
+      "top": "lime, lemon, bergamot, jasmine",
+      "mid": "calone, peach, freesia, rosemary",
+      "base": "cedar, patchouli, musk, amber"
+    },
+    "priceRange": "$$",
+    "genderLean": "masculine",
+    "emotion": "clean, effortless, fresh",
+    "aesthetic": "coastal morning, sea breeze, open window",
+    "colors": "ocean blue, white, silver",
+    "description": "the ocean at 7am before anyone else wakes up",
+    "vibeText": "Effortlessly clean in a way that looks like you didn't try",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "travel-memory",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "CK One",
+    "brand": "Calvin Klein",
+    "notes": {
+      "top": "bergamot, cardamom, pineapple, papaya",
+      "mid": "jasmine, violet, rose, nutmeg",
+      "base": "musk, cedar, sandalwood, amber"
+    },
+    "priceRange": "$",
+    "genderLean": "unisex",
+    "emotion": "casual, youthful, free",
+    "aesthetic": "90s nostalgia, shared bottle, spontaneous",
+    "colors": "white, clean gray, pale blue",
+    "description": "the scent of not overthinking anything",
+    "vibeText": "Borrowed from someone's bathroom and never gave it back",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Neroli Portofino",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "bergamot, mandarin, lemon, lavender",
+      "mid": "neroli, african orange flower, jasmine",
+      "base": "amber, ambrette, angelica, musk"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "sophisticated, bright, luxurious",
+    "aesthetic": "italian riviera, yacht deck, white flowers",
+    "colors": "aqua, white, pale gold",
+    "description": "citrus and white flowers on the most expensive balcony in italy",
+    "vibeText": "Wealthy enough to be casual about it",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "date-night",
+      "travel-memory"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Wood Sage & Sea Salt",
+    "brand": "Jo Malone",
+    "notes": {
+      "top": "ambrette seeds",
+      "mid": "sea salt, sage",
+      "base": "grapefruit, red algae"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "natural, windswept, grounded",
+    "aesthetic": "coastal cliff walk, wild herbs, driftwood",
+    "colors": "sage green, sand, storm gray",
+    "description": "hiking trail that ends at the ocean",
+    "vibeText": "The English coast in a single breath",
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "moods": [
+      "warm",
+      "fresh"
+    ],
+    "occasions": [
+      "travel-memory",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Un Jardin sur le Nil",
+    "brand": "Herm\u00e8s",
+    "notes": {
+      "top": "green mango, lotus, grapefruit",
+      "mid": "peony, orange, calamus",
+      "base": "incense, iris, labdanum, musk"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "whimsical, green, dreamy",
+    "aesthetic": "botanical garden, river bank, exotic fruits",
+    "colors": "pale green, mango, soft gold",
+    "description": "a garden that only exists in a watercolor painting",
+    "vibeText": "Somewhere between a memory and a daydream",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh"
+    ],
+    "occasions": [
+      "daily-comfort",
+      "travel-memory"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Black Orchid",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "truffle, gardenia, black currant, lemon, bergamot",
+      "mid": "orchid, spicy notes, fruity notes, lotus wood",
+      "base": "patchouli, incense, vanilla, vetiver, balsam"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "dark, sensual, powerful",
+    "aesthetic": "midnight garden, velvet curtain, dark glamour",
+    "colors": "black, deep purple, gold",
+    "description": "a greenhouse at midnight where forbidden flowers bloom",
+    "vibeText": "The villain origin story, but make it fashion",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark"
+    ],
+    "occasions": [
+      "night-out",
+      "main-character-energy"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Oud Wood",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "rosewood, cardamom, chinese pepper",
+      "mid": "oud, sandalwood, vetiver",
+      "base": "tonka bean, amber"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "sophisticated, smoky, mysterious",
+    "aesthetic": "incense shop, ancient wood, temple",
+    "colors": "dark wood, smoke, amber",
+    "description": "a door to a room that only opens for you",
+    "vibeText": "Power so quiet it doesn't need to announce itself",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm",
+      "dark",
+      "fresh"
+    ],
+    "occasions": [
+      "main-character-energy",
+      "quiet-power"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "La Nuit de L'Homme",
+    "brand": "Yves Saint Laurent",
+    "notes": {
+      "top": "cardamom, bergamot, lavender",
+      "mid": "cedar, coumarin, virginia cedar",
+      "base": "vetiver, cardomom"
+    },
+    "priceRange": "$$$",
+    "genderLean": "masculine",
+    "emotion": "seductive, intimate, magnetic",
+    "aesthetic": "candlelit bedroom, silk sheets, whispered secrets",
+    "colors": "midnight blue, silver, lavender",
+    "description": "the cologne equivalent of eye contact across a dark room",
+    "vibeText": "They'll remember how you smelled for years",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm",
+      "dark"
+    ],
+    "occasions": [
+      "night-out",
+      "date-night"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Noir de Noir",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "saffron, black rose",
+      "mid": "black truffle, vanilla, oud",
+      "base": "patchouli, tree moss, earth"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "dark, rich, earthy",
+    "aesthetic": "old rose garden at dusk, damp earth, decay and beauty",
+    "colors": "black, dark rose, earth brown",
+    "description": "roses growing through the floor of an abandoned cathedral",
+    "vibeText": "Beauty and darkness are the same thing",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark"
+    ],
+    "occasions": [
+      "night-out",
+      "forest-witch"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Hyrax",
+    "brand": "Zoologist",
+    "notes": {
+      "top": "oud, labdanum, castoreum",
+      "mid": "ambergris, civet, musk",
+      "base": "sandalwood, frankincense, myrrh"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "wild, untamed, primal",
+    "aesthetic": "feral, barnyard, agricultural",
+    "colors": "raw umber, animal brown, golden straw",
+    "description": "an animal you'll never see but always sense watching",
+    "vibeText": "Not for the faint of heart. Not for the tame.",
+    "seasons": [
+      "fall"
+    ],
+    "moods": [
+      "dark"
+    ],
+    "occasions": [
+      "forest-witch",
+      "main-character-energy"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Devil's Millhopper",
+    "brand": "Solstice Scents",
+    "notes": {
+      "top": "oakmoss, fern, wet stones",
+      "mid": "earth, mushroom, decaying leaves",
+      "base": "moss, ancient trees, mist"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "whimsical, mystical, enchanting",
+    "aesthetic": "cottagecore, forest witch, ancient sinkhole",
+    "colors": "moss green, foggy gray, earth brown",
+    "description": "the entrance to the fairy realm hidden in a Florida sinkhole",
+    "vibeText": "Moss, mystery, and a door that wasn't there yesterday",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark",
+      "fresh"
+    ],
+    "occasions": [
+      "forest-witch",
+      "rainy-sunday"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Tuscan Leather",
+    "brand": "Tom Ford",
+    "notes": {
+      "top": "raspberry, saffron, thyme",
+      "mid": "olibanum, night-blooming jasmine",
+      "base": "leather, amber, woody notes, suede"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "masculine",
+    "emotion": "bold, provocative, raw",
+    "aesthetic": "italian tannery, motorcycle jacket, red dust",
+    "colors": "oxblood, smoke, amber",
+    "description": "a leather jacket worn by someone who's lived in it",
+    "vibeText": "You don't wear this. This wears you.",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm",
+      "dark"
+    ],
+    "occasions": [
+      "night-out",
+      "main-character-energy"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Dark Rebel",
+    "brand": "John Varvatos",
+    "notes": {
+      "top": "clary sage, java plum",
+      "mid": "saffron, leather",
+      "base": "oud, woody notes, tonka bean"
+    },
+    "priceRange": "$$",
+    "genderLean": "masculine",
+    "emotion": "rebellious, raw, edgy",
+    "aesthetic": "back alley, motorcycle, rain-slicked streets",
+    "colors": "charcoal, black, dark blue",
+    "description": "trouble that smells incredible",
+    "vibeText": "The best bad decision you ever made",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark"
+    ],
+    "occasions": [
+      "night-out",
+      "main-character-energy"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Portrait of a Lady",
+    "brand": "Fr\u00e9d\u00e9ric Malle",
+    "notes": {
+      "top": "turkish rose, blackcurrant",
+      "mid": "clove, cinnamon, musk, sandalwood",
+      "base": "patchouli, benzoin, frankincense, amber"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "feminine",
+    "emotion": "dramatic, romantic, powerful",
+    "aesthetic": "opera house, red velvet, old money",
+    "colors": "deep red, black, gold",
+    "description": "the woman they wrote the novel about",
+    "vibeText": "She enters rooms and rewrites the story",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark"
+    ],
+    "occasions": [
+      "main-character-energy",
+      "date-night"
+    ],
+    "intensities": [
+      "statement",
+      "presence"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Bal d'Afrique",
+    "brand": "Byredo",
+    "notes": {
+      "top": "bergamot, lemon, neroli, african marigold",
+      "mid": "violet, jasmine, cyclamen",
+      "base": "vetiver, amber, musk, cedarwood"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "vibrant, warm, magnetic",
+    "aesthetic": "african sunset, celebration, dance",
+    "colors": "saffron, violet, warm gold",
+    "description": "a festival in a country you've never been to but miss",
+    "vibeText": "Joy distilled into something you can wear",
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "moods": [
+      "warm",
+      "dark"
+    ],
+    "occasions": [
+      "date-night",
+      "travel-memory"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Mod Noir",
+    "brand": "Marc Jacobs",
+    "notes": {
+      "top": "bergamot, orange blossom",
+      "mid": "jasmine, gardenia, heliotrope",
+      "base": "cedar, musk, benzoin"
+    },
+    "priceRange": "$$$",
+    "genderLean": "feminine",
+    "emotion": "mischievous, sneaky, playful",
+    "aesthetic": "burglar chic, gaming nostalgia, midnight gardens",
+    "colors": "neon green, black, electric blue",
+    "description": "the fragrance equivalent of a wink",
+    "vibeText": "You're up to something and everyone can tell",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "bright"
+    ],
+    "occasions": [
+      "night-out",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Cloud",
+    "brand": "Ariana Grande",
+    "notes": {
+      "top": "lavender blossom, pear, bergamot",
+      "mid": "coconut, praline, vanilla orchid",
+      "base": "creamy musks, blonde woods, cashmere"
+    },
+    "priceRange": "$$",
+    "genderLean": "feminine",
+    "emotion": "dreamy, sweet, floating",
+    "aesthetic": "cotton candy skies, pillow fort, daydream",
+    "colors": "lavender, baby pink, white",
+    "description": "what clouds would smell like if clouds had opinions",
+    "vibeText": "Soft enough to fall asleep in",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "fresh",
+      "bright"
+    ],
+    "occasions": [
+      "rainy-sunday",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Delina",
+    "brand": "Parfums de Marly",
+    "notes": {
+      "top": "litchi, rhubarb, bergamot, nutmeg",
+      "mid": "turkish rose, peony, vanilla",
+      "base": "cashmeran, cedar, musk, incense"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "feminine",
+    "emotion": "romantic, flirty, joyful",
+    "aesthetic": "rose garden party, champagne toast, blush pink",
+    "colors": "rose pink, cream, soft gold",
+    "description": "the romantic comedy where everything works out",
+    "vibeText": "Main character energy, but the sunshine version",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "moods": [
+      "dark",
+      "fresh",
+      "bright"
+    ],
+    "occasions": [
+      "date-night",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Mon Paris",
+    "brand": "Yves Saint Laurent",
+    "notes": {
+      "top": "strawberry, raspberry, pear",
+      "mid": "datura, jasmine, peony, white flowers",
+      "base": "patchouli, white musk, amber"
+    },
+    "priceRange": "$$$",
+    "genderLean": "feminine",
+    "emotion": "passionate, sweet, bold",
+    "aesthetic": "paris balcony, love letters, red lipstick",
+    "colors": "hot pink, red, berry",
+    "description": "falling in love on purpose",
+    "vibeText": "Every street in Paris was designed for this moment",
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "moods": [
+      "warm",
+      "bright"
+    ],
+    "occasions": [
+      "night-out",
+      "date-night"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Good Girl",
+    "brand": "Carolina Herrera",
+    "notes": {
+      "top": "almond, coffee",
+      "mid": "tuberose, jasmine, cocoa",
+      "base": "tonka bean, sandalwood"
+    },
+    "priceRange": "$$$",
+    "genderLean": "feminine",
+    "emotion": "confident, sexy, fun",
+    "aesthetic": "stiletto energy, late night, power move",
+    "colors": "black, red, electric",
+    "description": "the perfume that matches the shoes",
+    "vibeText": "Good? Maybe. Unforgettable? Absolutely.",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "warm",
+      "bright"
+    ],
+    "occasions": [
+      "night-out",
+      "main-character-energy"
+    ],
+    "intensities": [
+      "presence",
+      "whisper"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Baccarat Rouge 540",
+    "brand": "Maison Francis Kurkdjian",
+    "notes": {
+      "top": "saffron, jasmine",
+      "mid": "amberwood, ambergris",
+      "base": "fir resin, cedar"
+    },
+    "priceRange": "$$$$",
+    "genderLean": "unisex",
+    "emotion": "ethereal, magnetic, otherworldly",
+    "aesthetic": "crystal palace, alien beauty, modern luxury",
+    "colors": "rose gold, amber, translucent",
+    "description": "a fragrance from a dimension where everything is more beautiful",
+    "vibeText": "People will stop you on the street. Every time.",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "dark",
+      "bright"
+    ],
+    "occasions": [
+      "main-character-energy",
+      "date-night"
+    ],
+    "intensities": [
+      "presence",
+      "statement"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "JHAG Not a Perfume",
+    "brand": "Juliette Has a Gun",
+    "notes": {
+      "top": "cetalox/ambroxan",
+      "mid": "cetalox",
+      "base": "cetalox, skin musk"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "minimal, clean, skin-like",
+    "aesthetic": "your-skin-but-better, invisible luxury",
+    "colors": "nude, blush, transparent",
+    "description": "the scent of a secret only the closest people will know",
+    "vibeText": "The fragrance for people who say they don't wear fragrance",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "fresh",
+      "bright"
+    ],
+    "occasions": [
+      "quiet-power",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Lolita Lempicka",
+    "brand": "Lolita Lempicka",
+    "notes": {
+      "top": "ivy, anise",
+      "mid": "violet, iris, wild rose",
+      "base": "tonka bean, vanilla, musk, praline"
+    },
+    "priceRange": "$$",
+    "genderLean": "feminine",
+    "emotion": "enchanting, sweet, mysterious",
+    "aesthetic": "fairy tale, enchanted forest, magic potion",
+    "colors": "deep purple, forest green, gold",
+    "description": "a spell disguised as a perfume",
+    "vibeText": "Once upon a time, but make it dangerous",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "moods": [
+      "dark",
+      "bright"
+    ],
+    "occasions": [
+      "night-out",
+      "forest-witch"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "I Don't Know What",
+    "brand": "D.S. & Durga",
+    "notes": {
+      "top": "bergamot",
+      "mid": "ambrette, mastic, ambroxan",
+      "base": "white musk, cashmeran, iso e super"
+    },
+    "priceRange": "$$$",
+    "genderLean": "unisex",
+    "emotion": "ineffable, magnetic, warm",
+    "aesthetic": "deja vu, universal attraction, clean warmth",
+    "colors": "warm gray, soft amber, skin tone",
+    "description": "the scent everyone loves but nobody can name",
+    "vibeText": "Like deja vu in cologne form",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "warm",
+      "dark",
+      "bright"
+    ],
+    "occasions": [
+      "quiet-power",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Glossier You",
+    "brand": "Glossier",
+    "notes": {
+      "top": "pink pepper, iris root",
+      "mid": "ambrette, ambrox",
+      "base": "musk, woody amber"
+    },
+    "priceRange": "$$",
+    "genderLean": "unisex",
+    "emotion": "intimate, warm, personal",
+    "aesthetic": "your best self, morning after, natural beauty",
+    "colors": "blush pink, warm nude, soft",
+    "description": "your skin on the best day of your life",
+    "vibeText": "Smells like you, if you were always this perfect",
+    "seasons": [
+      "all seasons"
+    ],
+    "moods": [
+      "warm",
+      "dark",
+      "bright"
+    ],
+    "occasions": [
+      "date-night",
+      "daily-comfort"
+    ],
+    "intensities": [
+      "whisper",
+      "presence"
+    ]
+  }
+]

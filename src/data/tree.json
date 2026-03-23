@@ -1,0 +1,113 @@
+{
+  "moods": {
+    "warm": {
+      "label": "Warm & Cozy",
+      "subtitle": "nostalgic, comforting, healing",
+      "gradient": "from-amber-900/40 to-orange-800/30",
+      "occasions": {
+        "rainy-sunday": {
+          "label": "Rainy Sunday In",
+          "subtitle": "tea, blankets, nowhere to be"
+        },
+        "date-night": {
+          "label": "Date Night",
+          "subtitle": "intimate, close, intentional"
+        },
+        "daily-comfort": {
+          "label": "Daily Comfort",
+          "subtitle": "your everyday armor"
+        },
+        "travel-memory": {
+          "label": "Travel Memory",
+          "subtitle": "a place you've been or dream of"
+        }
+      }
+    },
+    "fresh": {
+      "label": "Fresh & Clean",
+      "subtitle": "dewy, light, calm, natural",
+      "gradient": "from-sky-200/40 to-emerald-200/30",
+      "occasions": {
+        "daily-comfort": {
+          "label": "Daily Comfort",
+          "subtitle": "effortless, everyday clean"
+        },
+        "travel-memory": {
+          "label": "Travel Memory",
+          "subtitle": "coastal air, foreign gardens"
+        },
+        "rainy-sunday": {
+          "label": "Quiet Morning",
+          "subtitle": "gentle, unhurried, soft"
+        },
+        "quiet-power": {
+          "label": "Quiet Confidence",
+          "subtitle": "clean but magnetic"
+        }
+      }
+    },
+    "dark": {
+      "label": "Dark & Mysterious",
+      "subtitle": "wild, enchanting, sophisticated",
+      "gradient": "from-slate-900/50 to-purple-900/30",
+      "occasions": {
+        "main-character-energy": {
+          "label": "Main Character Energy",
+          "subtitle": "you are the plot twist"
+        },
+        "night-out": {
+          "label": "Night Out",
+          "subtitle": "dark rooms, loud music, eye contact"
+        },
+        "quiet-power": {
+          "label": "Quiet Power",
+          "subtitle": "presence without volume"
+        },
+        "forest-witch": {
+          "label": "Forest Witch",
+          "subtitle": "moss, mystery, old magic"
+        }
+      }
+    },
+    "bright": {
+      "label": "Bright & Playful",
+      "subtitle": "mischievous, joyful, whimsical",
+      "gradient": "from-rose-300/30 to-fuchsia-300/20",
+      "occasions": {
+        "daily-comfort": {
+          "label": "Everyday Joy",
+          "subtitle": "happiness you can wear"
+        },
+        "date-night": {
+          "label": "Date Night",
+          "subtitle": "flirty, fun, magnetic"
+        },
+        "night-out": {
+          "label": "Night Out",
+          "subtitle": "the life of everywhere"
+        },
+        "main-character-energy": {
+          "label": "Main Character Energy",
+          "subtitle": "spotlight loves you"
+        }
+      }
+    }
+  },
+  "intensities": [
+    {
+      "id": "whisper",
+      "label": "Whisper",
+      "subtitle": "subtle, close-to-skin, just for you"
+    },
+    {
+      "id": "presence",
+      "label": "Presence",
+      "subtitle": "noticeable, confident, your signature"
+    },
+    {
+      "id": "statement",
+      "label": "Statement",
+      "subtitle": "bold, fills the room, unforgettable"
+    }
+  ]
+}
