@@ -4,3 +4,4 @@ out/
 .DS_Store
 *.db
 .vercel
+next-env.d.ts
